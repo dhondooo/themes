@@ -293,7 +293,7 @@ def index_html(langs):
     </section>
   </main>"""
     fonts = "&".join(sorted({part for l in langs for part in l["sys"]["google"].split("&")}))
-    return page("Dhondooo Themes", f"{len(langs)} design languages in light and dark, each with tokens, contrast checks and a DESIGN.md.", body, fonts, "/")
+    return page("Themes | DHONDOOO", f"{len(langs)} design languages in light and dark, each with tokens, contrast checks and a DESIGN.md.", body, fonts, "/")
 
 
 def lang_html(l, prev, nxt):
@@ -352,7 +352,7 @@ def lang_html(l, prev, nxt):
       <nav class="pn" aria-label="Other languages"><a href="/{prev['id']}/">← {e(prev['name'])}</a><a href="/{nxt['id']}/">{e(nxt['name'])} →</a></nav>
     </section>
   </main>"""
-    return page(f"{l['name']} · Dhondooo Themes", l["summary"], body, s["google"], f"/{l['id']}/")
+    return page(f"{l['name']} · Themes | DHONDOOO", l["summary"], body, s["google"], f"/{l['id']}/")
 
 # ------------------------------------------------------------------ main
 def outputs():
