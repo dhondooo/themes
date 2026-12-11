@@ -1,0 +1,84 @@
+/* Native iOS · dhondooo themes · https://themes.dhondooo.com/native/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Colour variants: add data-variant="secure-ledger" to <html>.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", Inter, sans-serif;
+  --font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", Inter, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --display-size: clamp(1.9rem, 1.6rem + 1.2vw, 2.1rem);
+  --display-weight: 700;
+  --display-tracking: -0.02em;
+  --radius: 10px;
+  --radius-lg: 12px;
+  --radius-tag: 999px;
+  --border-width: 0px;
+  --shadow: none;
+  --shadow-button: none;
+  --duration: 200ms;
+  --ease: cubic-bezier(.25, .1, .25, 1);
+  --bg: light-dark(#f2f2f7, #000000);
+  --surface: light-dark(#ffffff, #1c1c1e);
+  --surface-raised: light-dark(#e5e5ea, #2c2c2e);
+  --surface-inset: light-dark(#ffffff, #1c1c1e);
+  --text: light-dark(#000000, #ffffff);
+  --text-2: light-dark(#3c3c43, #c7c7cc);
+  --text-3: light-dark(#6c6c70, #8e8e93);
+  --line: light-dark(#d1d1d6, #38383a);
+  --line-strong: light-dark(#8e8e93, #6a6a6d);
+  --accent: light-dark(#007aff, #0a84ff);
+  --accent-hover: light-dark(#0069de, #4b9afe);
+  --accent-subtle: light-dark(#e7f0fe, #212e41);
+  --accent-text: light-dark(#1767cf, #4796f9);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#34c759, #30d158);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #2d3730);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #3a342e);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #3b3232);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #2f353c);
+  --focus: light-dark(#007aff, #0a84ff);
+  --selection: light-dark(#b9d3fd, #001029);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* Secure Ledger · id-master · concept */
+:root[data-variant="secure-ledger"] {
+  --bg: light-dark(#ecf3fe, #000001);
+  --surface: light-dark(#ffffff, #111d2e);
+  --surface-raised: light-dark(#d8e7fd, #202d3f);
+  --surface-inset: light-dark(#ffffff, #111d2e);
+  --text: light-dark(#000000, #ffffff);
+  --text-2: light-dark(#333d4d, #bcc9dc);
+  --text-3: light-dark(#626d7e, #8390a1);
+  --line: light-dark(#c2d3eb, #2c394c);
+  --line-strong: light-dark(#8090a6, #5d6b81);
+  --accent: light-dark(#1b365d, #6b9bff);
+  --accent-hover: light-dark(#0c264c, #8cb0fa);
+  --accent-subtle: light-dark(#e1e5eb, #1f314f);
+  --accent-text: light-dark(#1b365d, #6b9bff);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#007aff, #0a84ff);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #213940);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #31363d);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #323341);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #25354b);
+  --focus: light-dark(#1b365d, #6b9bff);
+  --selection: light-dark(#acbacf, #0b1935);
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

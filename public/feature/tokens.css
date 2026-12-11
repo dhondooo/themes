@@ -1,0 +1,240 @@
+/* Feature-coded Dashboard · dhondooo themes · https://themes.dhondooo.com/feature/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Colour variants: add data-variant="midnight-gold", "ocean-depths", "forest-ember", "neon-dark", "arctic-cool" to <html>.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Mono:wght@400;500&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+  --display-size: clamp(1.8rem, 1.4rem + 1.6vw, 2.3rem);
+  --display-weight: 700;
+  --display-tracking: -0.02em;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --radius-tag: 999px;
+  --border-width: 1px;
+  --shadow: 0 1px 2px rgb(0 0 0 / .06), 0 4px 12px rgb(0 0 0 / .06);
+  --shadow-button: none;
+  --duration: 180ms;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --bg: light-dark(#ffffff, #000000);
+  --surface: light-dark(#f5f5f5, #171717);
+  --surface-raised: light-dark(#fafafa, #262626);
+  --surface-inset: light-dark(#ffffff, #0a0a0a);
+  --text: light-dark(#171717, #f5f5f5);
+  --text-2: light-dark(#404040, #d4d4d4);
+  --text-3: light-dark(#6b6b6b, #a3a3a3);
+  --line: light-dark(#e5e5e5, #262626);
+  --line-strong: light-dark(#8d8d8d, #646464);
+  --accent: light-dark(#d97706, #f59e0b);
+  --accent-hover: light-dark(#bf690a, #feb75e);
+  --accent-subtle: light-dark(#f3e6dd, #392d1f);
+  --accent-text: light-dark(#9a5616, #f59e0b);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#0284c7, #38bdf8);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#dfe7e0, #28322a);
+  --warning: light-dark(#865c15, #fdcb84);
+  --warning-subtle: light-dark(#ebe5de, #363027);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#efe1df, #362d2c);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#dfe5ed, #2b3035);
+  --focus: light-dark(#d97706, #f59e0b);
+  --selection: light-dark(#f7dac4, #271500);
+  --feature-1: #f97316; /* Dashboard */
+  --feature-2: #0284c7; /* Stocks */
+  --feature-3: #059669; /* Funds */
+  --feature-4: #eab308; /* Calculator */
+  --feature-5: #8b5cf6; /* Journey */
+  --feature-6: #e11d48; /* Goals */
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* Midnight Gold · fire-tracker · colorPalettes.ts */
+:root[data-variant="midnight-gold"] {
+  --bg: light-dark(#ffffff, #000000);
+  --surface: light-dark(#f1f5fe, #131720);
+  --surface-raised: light-dark(#f8faff, #212630);
+  --surface-inset: light-dark(#ffffff, #070a12);
+  --text: light-dark(#131720, #f1f5fe);
+  --text-2: light-dark(#3b404b, #ced4e2);
+  --text-3: light-dark(#666b77, #9da3b0);
+  --line: light-dark(#dfe5f3, #212630);
+  --line-strong: light-dark(#878d99, #5f6470);
+  --accent: light-dark(#9a7c0f, #d4af37);
+  --accent-hover: light-dark(#856b0b, #e8c24e);
+  --accent-subtle: light-dark(#e6e6e4, #302f2a);
+  --accent-text: light-dark(#7c6517, #d4af37);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#1d4ed8, #60a5fa);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#dce7e8, #243333);
+  --warning: light-dark(#865c15, #fdcb84);
+  --warning-subtle: light-dark(#e7e5e7, #323030);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#ebe1e7, #332d34);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#dbe5f5, #27303e);
+  --focus: light-dark(#9a7c0f, #d4af37);
+  --selection: light-dark(#e2dac2, #201803);
+  --feature-1: #f59e0b; /* Dashboard */
+  --feature-2: #1d4ed8; /* Stocks */
+  --feature-3: #059669; /* Funds */
+  --feature-4: #c2410c; /* Calculator */
+  --feature-5: #9333ea; /* Journey */
+  --feature-6: #dc2626; /* Goals */
+}
+
+/* Ocean Depths · fire-tracker · colorPalettes.ts */
+:root[data-variant="ocean-depths"] {
+  --bg: light-dark(#ffffff, #000001);
+  --surface: light-dark(#edf7fe, #031928);
+  --surface-raised: light-dark(#f6fbff, #112939);
+  --surface-inset: light-dark(#ffffff, #010b16);
+  --text: light-dark(#091923, #edf7fe);
+  --text-2: light-dark(#32424f, #c3d7e7);
+  --text-3: light-dark(#5c6e7b, #93a6b5);
+  --line: light-dark(#d0e9fd, #112939);
+  --line-strong: light-dark(#7691a5, #4e687b);
+  --accent: light-dark(#0284c7, #38bdf8);
+  --accent-hover: light-dark(#0072ac, #70cfff);
+  --accent-subtle: light-dark(#d6e9f8, #093248);
+  --accent-text: light-dark(#136a9e, #38bdf8);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#0369a1, #7dd3fc);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#d8e9e8, #13353a);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#e4e7e7, #273338);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#e8e3e7, #28303c);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#d7e7f5, #193245);
+  --focus: light-dark(#0284c7, #38bdf8);
+  --selection: light-dark(#c3ddf1, #012034);
+  --feature-1: #fb923c; /* Dashboard */
+  --feature-2: #0369a1; /* Stocks */
+  --feature-3: #14b8a6; /* Funds */
+  --feature-4: #f59e0b; /* Calculator */
+  --feature-5: #6366f1; /* Journey */
+  --feature-6: #f472b6; /* Goals */
+}
+
+/* Forest Ember · fire-tracker · colorPalettes.ts */
+:root[data-variant="forest-ember"] {
+  --bg: light-dark(#fffffe, #000000);
+  --surface: light-dark(#f5f6f0, #171713);
+  --surface-raised: light-dark(#fafbf5, #262622);
+  --surface-inset: light-dark(#fffffe, #0a0a07);
+  --text: light-dark(#171713, #f5f6f0);
+  --text-2: light-dark(#40403c, #d4d5cf);
+  --text-3: light-dark(#6b6b67, #a3a49e);
+  --line: light-dark(#e5e6e0, #262622);
+  --line-strong: light-dark(#8d8d88, #646460);
+  --accent: light-dark(#c2410c, #ea580c);
+  --accent-hover: light-dark(#a73606, #f7743f);
+  --accent-subtle: light-dark(#f2e1d6, #392418);
+  --accent-text: light-dark(#af3e13, #f3601c);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#16a34a, #4ade80);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#dfe8dc, #283226);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#ebe6da, #362f23);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#efe2db, #362d28);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#dfe6e8, #2b3032);
+  --focus: light-dark(#c2410c, #ea580c);
+  --selection: light-dark(#f4ccbe, #240700);
+  --feature-1: #f97316; /* Dashboard */
+  --feature-2: #16a34a; /* Stocks */
+  --feature-3: #0d9488; /* Funds */
+  --feature-4: #eab308; /* Calculator */
+  --feature-5: #a855f7; /* Journey */
+  --feature-6: #dc2626; /* Goals */
+}
+
+/* Neon Dark · fire-tracker · colorPalettes.ts */
+:root[data-variant="neon-dark"] {
+  --bg: light-dark(#ffffff, #000000);
+  --surface: light-dark(#f5f5f7, #171718);
+  --surface-raised: light-dark(#fafafc, #262627);
+  --surface-inset: light-dark(#ffffff, #0a0a0b);
+  --text: light-dark(#171718, #f5f5f7);
+  --text-2: light-dark(#404042, #d4d4d6);
+  --text-3: light-dark(#6b6b6d, #a3a3a5);
+  --line: light-dark(#e5e5e7, #262627);
+  --line-strong: light-dark(#8d8d8e, #646466);
+  --accent: light-dark(#ea580c, #fb923c);
+  --accent-hover: light-dark(#cd4d0c, #fdaf78);
+  --accent-subtle: light-dark(#f7e4de, #3a2b22);
+  --accent-text: light-dark(#b24208, #fb923c);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#0891b2, #22d3ee);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#dfe7e2, #28322b);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#ebe5e0, #363028);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#efe1e1, #362d2d);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#dfe5ee, #2b3036);
+  --focus: light-dark(#ea580c, #fb923c);
+  --selection: light-dark(#fcd4c6, #281303);
+  --feature-1: #fb923c; /* Dashboard */
+  --feature-2: #22d3ee; /* Stocks */
+  --feature-3: #84cc16; /* Funds */
+  --feature-4: #fcd34d; /* Calculator */
+  --feature-5: #d946ef; /* Journey */
+  --feature-6: #f43f5e; /* Goals */
+}
+
+/* Arctic Cool · fire-tracker · colorPalettes.ts */
+:root[data-variant="arctic-cool"] {
+  --bg: light-dark(#ffffff, #000000);
+  --surface: light-dark(#f1f5fe, #131720);
+  --surface-raised: light-dark(#f8faff, #212630);
+  --surface-inset: light-dark(#ffffff, #070a12);
+  --text: light-dark(#131720, #f1f5fe);
+  --text-2: light-dark(#3b404b, #ced4e2);
+  --text-3: light-dark(#666b77, #9da3b0);
+  --line: light-dark(#dfe5f3, #212630);
+  --line-strong: light-dark(#878d99, #5f6470);
+  --accent: light-dark(#0284c7, #0ea5e9);
+  --accent-hover: light-dark(#0072ac, #34b8fd);
+  --accent-subtle: light-dark(#d9e8f8, #1a2d3f);
+  --accent-text: light-dark(#136a9e, #0ea5e9);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#3b82f6, #60a5fa);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#dce7e8, #243333);
+  --warning: light-dark(#865c15, #fdcb84);
+  --warning-subtle: light-dark(#e7e5e7, #323030);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#ebe1e7, #332d34);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#dbe5f5, #27303e);
+  --focus: light-dark(#0284c7, #0ea5e9);
+  --selection: light-dark(#c3ddf1, #001624);
+  --feature-1: #38bdf8; /* Dashboard */
+  --feature-2: #3b82f6; /* Stocks */
+  --feature-3: #10b981; /* Funds */
+  --feature-4: #fbbf24; /* Calculator */
+  --feature-5: #a78bfa; /* Journey */
+  --feature-6: #fb7185; /* Goals */
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

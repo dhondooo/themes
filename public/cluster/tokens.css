@@ -1,0 +1,84 @@
+/* Instrument Cluster · dhondooo themes · https://themes.dhondooo.com/cluster/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Colour variants: add data-variant="neon-cyber" to <html>.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: "Chakra Petch", system-ui, sans-serif;
+  --font-body: Barlow, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --display-size: clamp(1.9rem, 1.4rem + 2vw, 2.6rem);
+  --display-weight: 600;
+  --display-tracking: 0;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --radius-tag: 999px;
+  --border-width: 1px;
+  --shadow: 0 0 0 1px var(--line), 0 10px 30px -12px rgb(0 0 0 / .5);
+  --shadow-button: 0 0 18px color-mix(in srgb, var(--accent) 35%, transparent);
+  --duration: 220ms;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+  --bg: light-dark(#f4f6fa, #0a0a0f);
+  --surface: light-dark(#ffffff, #12131a);
+  --surface-raised: light-dark(#e9eef6, #1a1b24);
+  --surface-inset: light-dark(#fdfefe, #0d0e14);
+  --text: light-dark(#10151f, #ffffff);
+  --text-2: light-dark(#4a5468, #a0a3bd);
+  --text-3: light-dark(#677184, #7d81a0);
+  --line: light-dark(#dfe3ea, #1f2438);
+  --line-strong: light-dark(#8c95a5, #5a6381);
+  --accent: light-dark(#00a3c6, #00e5ff);
+  --accent-hover: light-dark(#078fae, #99f0fe);
+  --accent-subtle: light-dark(#e8f4f8, #1e333d);
+  --accent-text: light-dark(#1d768e, #00e5ff);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#e5582a, #ff6b35);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #232f2d);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #312c2b);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #31292f);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #262c38);
+  --focus: light-dark(#1d768e, #00e5ff);
+  --selection: light-dark(#c0dfec, #1c3e48);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* Neon Cyber · speed-pulse · concept */
+:root[data-variant="neon-cyber"] {
+  --bg: light-dark(#f3f6ff, #0a0e27);
+  --surface: light-dark(#ffffff, #121735);
+  --surface-raised: light-dark(#e8edfe, #1a2045);
+  --surface-inset: light-dark(#fdfeff, #0d1130);
+  --text: light-dark(#111421, #ffffff);
+  --text-2: light-dark(#4e5365, #9fa4b9);
+  --text-3: light-dark(#6b7083, #7d8396);
+  --line: light-dark(#dde2f5, #1f2438);
+  --line-strong: light-dark(#8f94a5, #5f6682);
+  --accent: light-dark(#0891b2, #00ffff);
+  --accent-hover: light-dark(#077e9b, #cffffe);
+  --accent-subtle: light-dark(#e6f2f6, #1c3b56);
+  --accent-text: light-dark(#18758f, #00ffff);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#c026d3, #ff00ff);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #213447);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #313245);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #322e48);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #263051);
+  --focus: light-dark(#0891b2, #00ffff);
+  --selection: light-dark(#bddaea, #18485d);
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

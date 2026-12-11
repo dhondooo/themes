@@ -1,0 +1,53 @@
+/* Neon Arcade · dhondooo themes · https://themes.dhondooo.com/arcade/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@500;700&family=JetBrains+Mono:wght@400&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: Bungee, Impact, sans-serif;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --display-size: clamp(1.9rem, 1.4rem + 2vw, 2.6rem);
+  --display-weight: 400;
+  --display-tracking: 0;
+  --radius: 8px;
+  --radius-lg: 10px;
+  --radius-tag: 4px;
+  --border-width: 2px;
+  --shadow: 0 0 0 1px var(--line-strong), 0 0 18px color-mix(in srgb, var(--line-strong) 30%, transparent);
+  --shadow-button: 0 0 12px color-mix(in srgb, var(--accent) 45%, transparent);
+  --duration: 160ms;
+  --ease: ease-out;
+  --bg: light-dark(#fff5fb, #0a0a0f);
+  --surface: light-dark(#ffffff, #170b29);
+  --surface-raised: light-dark(#fde4f2, #22113a);
+  --surface-inset: light-dark(#ffffff, #0f0818);
+  --text: light-dark(#1a0a2e, #ffffff);
+  --text-2: light-dark(#4a3566, #d4c6f0);
+  --text-3: light-dark(#6f5d8c, #a596c8);
+  --line: light-dark(#f3cde4, #2f1a4d);
+  --line-strong: light-dark(#c2127a, #ff1493);
+  --accent: light-dark(#0e7490, #00ffff);
+  --accent-hover: light-dark(#05627a, #cffffe);
+  --accent-subtle: light-dark(#e4eef1, #26314b);
+  --accent-text: light-dark(#0e7490, #00ffff);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#db2777, #ff1493);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #282a3c);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #34273a);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #35233e);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #2b2646);
+  --focus: light-dark(#0e7490, #00ffff);
+  --selection: light-dark(#c2d0dd, #1d4448);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

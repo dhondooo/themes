@@ -1,0 +1,53 @@
+/* Material Product · dhondooo themes · https://themes.dhondooo.com/material/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Mono&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: Roboto, system-ui, sans-serif;
+  --font-body: Roboto, system-ui, sans-serif;
+  --font-mono: "Roboto Mono", ui-monospace, monospace;
+  --display-size: clamp(1.6rem, 1.3rem + 1.2vw, 2rem);
+  --display-weight: 500;
+  --display-tracking: 0;
+  --radius: 4px;
+  --radius-lg: 8px;
+  --radius-tag: 16px;
+  --border-width: 0px;
+  --shadow: 0 1px 3px rgb(0 0 0 / .14), 0 1px 2px rgb(0 0 0 / .20);
+  --shadow-button: 0 2px 2px rgb(0 0 0 / .2);
+  --duration: 200ms;
+  --ease: cubic-bezier(.4, 0, .2, 1);
+  --bg: light-dark(#f6f8fa, #0f1113);
+  --surface: light-dark(#ffffff, #1a1d21);
+  --surface-raised: light-dark(#eef1f4, #24282d);
+  --surface-inset: light-dark(#ffffff, #15181b);
+  --text: light-dark(#1f2328, #f0f3f6);
+  --text-2: light-dark(#4b545d, #c2c9d1);
+  --text-3: light-dark(#6a737d, #8b949e);
+  --line: light-dark(#d0d7de, #30363d);
+  --line-strong: light-dark(#8a939b, #626a73);
+  --accent: light-dark(#0564d4, #4493f8);
+  --accent-hover: light-dark(#1456ad, #69a7fa);
+  --accent-subtle: light-dark(#e3edfc, #233043);
+  --accent-text: light-dark(#0564d4, #4897fc);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#ff6a00, #ff8a3d);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #2a3833);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #393531);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #393335);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #2d353f);
+  --focus: light-dark(#0564d4, #4493f8);
+  --selection: light-dark(#b8d0f3, #1f324b);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

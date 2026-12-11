@@ -1,0 +1,53 @@
+/* Blueprint · dhondooo themes · https://themes.dhondooo.com/blueprint/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: "IBM Plex Sans Condensed", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --display-size: clamp(1.9rem, 1.4rem + 2vw, 2.7rem);
+  --display-weight: 600;
+  --display-tracking: 0;
+  --radius: 2px;
+  --radius-lg: 2px;
+  --radius-tag: 2px;
+  --border-width: 1px;
+  --shadow: none;
+  --shadow-button: none;
+  --duration: 160ms;
+  --ease: ease-out;
+  --bg: light-dark(#eef5fb, #081626);
+  --surface: light-dark(#fbfdff, #0c223a);
+  --surface-raised: light-dark(#e2eef8, #113052);
+  --surface-inset: light-dark(#ffffff, #0a1c31);
+  --text: light-dark(#0b2540, #eaf6ff);
+  --text-2: light-dark(#34587a, #a9c8e2);
+  --text-3: light-dark(#58779a, #7a9cbc);
+  --line: light-dark(#c4dbee, #1c4268);
+  --line-strong: light-dark(#2f6fa3, #38bdf8);
+  --accent: light-dark(#0369a1, #38bdf8);
+  --accent-hover: light-dark(#135783, #70cfff);
+  --accent-subtle: light-dark(#e0ebf4, #143b58);
+  --accent-text: light-dark(#0369a1, #38bdf8);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#c2410c, #f59e0b);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e4eee9, #1c3d4b);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f0ece7, #2f3b48);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f4e8e8, #30384c);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e4ecf6, #213a56);
+  --focus: light-dark(#0369a1, #38bdf8);
+  --selection: light-dark(#b3cde3, #163f5a);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

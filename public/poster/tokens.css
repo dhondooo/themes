@@ -1,0 +1,84 @@
+/* Panaflex Poster · dhondooo themes · https://themes.dhondooo.com/poster/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Colour variants: add data-variant="chaupar" to <html>.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@500;600;800&family=JetBrains+Mono:wght@400&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: Anton, Impact, sans-serif;
+  --font-body: Archivo, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --display-size: clamp(2.6rem, 1.8rem + 3.6vw, 4rem);
+  --display-weight: 400;
+  --display-tracking: 0.01em;
+  --radius: 2px;
+  --radius-lg: 2px;
+  --radius-tag: 2px;
+  --border-width: 3px;
+  --shadow: 6px 6px 0 color-mix(in srgb, var(--text) 22%, transparent);
+  --shadow-button: none;
+  --duration: 160ms;
+  --ease: ease-out;
+  --bg: light-dark(#fff8d6, #002244);
+  --surface: light-dark(#ffffff, #0a2e5c);
+  --surface-raised: light-dark(#fff1a8, #123a6d);
+  --surface-inset: light-dark(#ffffff, #001a33);
+  --text: light-dark(#001a33, #ffffff);
+  --text-2: light-dark(#24405f, #c9d6e8);
+  --text-3: light-dark(#4a6280, #9fb0c6);
+  --line: light-dark(#f0d97a, #1f4573);
+  --line-strong: light-dark(#002244, #fff200);
+  --accent: light-dark(#d7141c, #ed1c24);
+  --accent-hover: light-dark(#b90c15, #fa4c45);
+  --accent-subtle: light-dark(#ffe7e4, #3d3759);
+  --accent-text: light-dark(#d30817, #f8887d);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#0054a6, #fff200);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #194a69);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #314767);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #33446a);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #224674);
+  --focus: light-dark(#d7141c, #ed1c24);
+  --selection: light-dark(#fcc2a3, #493145);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* Chaupar Festive · dosti-games · concept */
+:root[data-variant="chaupar"] {
+  --bg: light-dark(#fdf2e3, #2c1810);
+  --surface: light-dark(#ffffff, #3d2418);
+  --surface-raised: light-dark(#f8e3c4, #4a2d1f);
+  --surface-inset: light-dark(#ffffff, #24140d);
+  --text: light-dark(#25140e, #ffffff);
+  --text-2: light-dark(#4c3932, #e6cfc6);
+  --text-3: light-dark(#705b53, #c0a9a0);
+  --line: light-dark(#f4d0c2, #593c31);
+  --line-strong: light-dark(#341a10, #fee6dc);
+  --accent: light-dark(#b45309, #f59e0b);
+  --accent-hover: light-dark(#9b4604, #feb75e);
+  --accent-subtle: light-dark(#f8eae3, #5b381d);
+  --accent-text: light-dark(#b04f01, #f59e0b);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#15803d, #22c55e);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #4d3f2b);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #583b27);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #58392d);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #4e3d38);
+  --focus: light-dark(#b45309, #f59e0b);
+  --selection: light-dark(#ebc5ab, #5e3a18);
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

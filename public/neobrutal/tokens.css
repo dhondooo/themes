@@ -1,0 +1,114 @@
+/* Neobrutal · dhondooo themes · https://themes.dhondooo.com/neobrutal/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Colour variants: add data-variant="kirkut", "khakay" to <html>.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --display-size: clamp(2rem, 1.4rem + 2.6vw, 3rem);
+  --display-weight: 700;
+  --display-tracking: -0.03em;
+  --radius: 0px;
+  --radius-lg: 0px;
+  --radius-tag: 0px;
+  --border-width: 2.5px;
+  --shadow: 5px 5px 0 var(--line-strong);
+  --shadow-button: 3px 3px 0 var(--line-strong);
+  --duration: 120ms;
+  --ease: linear;
+  --bg: light-dark(#fffbeb, #16140f);
+  --surface: light-dark(#ffffff, #221f18);
+  --surface-raised: light-dark(#fef3c7, #2c2820);
+  --surface-inset: light-dark(#ffffff, #1b1913);
+  --text: light-dark(#0a0a0a, #fffbeb);
+  --text-2: light-dark(#3f3f46, #d6d0bd);
+  --text-3: light-dark(#6b6b73, #a39e8f);
+  --line: light-dark(#d9d2bd, #4a4538);
+  --line-strong: light-dark(#0a0a0a, #fffbeb);
+  --accent: light-dark(#4ade80, #4ade80);
+  --accent-hover: light-dark(#2eca6d, #62f293);
+  --accent-subtle: light-dark(#edfcf0, #2f3d29);
+  --accent-text: light-dark(#198245, #4ade80);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#fde047, #fde047);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #323a2b);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #403728);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #40342d);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #353837);
+  --focus: light-dark(#198245, #4ade80);
+  --selection: light-dark(#d5f4cd, #2b452b);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* Tape-Ball · Kirkut · app/theme/colors.ts + colorsDark.ts */
+:root[data-variant="kirkut"] {
+  --bg: light-dark(#f2ffd6, #0d120a);
+  --surface: light-dark(#fffffe, #171f12);
+  --surface-raised: light-dark(#e9ffaa, #1f2a18);
+  --surface-inset: light-dark(#fffffe, #111709);
+  --text: light-dark(#080c02, #f7feea);
+  --text-2: light-dark(#3d4232, #cdd3c0);
+  --text-3: light-dark(#696f5d, #9ba18e);
+  --line: light-dark(#cfd6c1, #434837);
+  --line-strong: light-dark(#080c02, #f7feea);
+  --accent: light-dark(#15d74f, #22c55e);
+  --accent-hover: light-dark(#1fc049, #41d971);
+  --accent-subtle: light-dark(#ebfbea, #1f391f);
+  --accent-text: light-dark(#178030, #22c55e);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#ffd700, #ccad00);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e8, #273a25);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee6, #363722);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae7, #373427);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef5, #2a3832);
+  --focus: light-dark(#178030, #22c55e);
+  --selection: light-dark(#c5f5b3, #1b3e1f);
+}
+
+/* Ink Flow · khakay · concept */
+:root[data-variant="khakay"] {
+  --bg: light-dark(#ffffff, #09090b);
+  --surface: light-dark(#ffffff, #18181b);
+  --surface-raised: light-dark(#f4f4f5, #222226);
+  --surface-inset: light-dark(#ffffff, #111113);
+  --text: light-dark(#0a0a0a, #fffbeb);
+  --text-2: light-dark(#3f3f46, #d6d0bd);
+  --text-3: light-dark(#6b6b73, #a39e8f);
+  --line: light-dark(#d9d2bd, #4a4538);
+  --line-strong: light-dark(#0a0a0a, #fffbeb);
+  --accent: light-dark(#ef4444, #f87171);
+  --accent-hover: light-dark(#d92c32, #ff908d);
+  --accent-subtle: light-dark(#feecea, #3b282a);
+  --accent-text: light-dark(#d0202a, #f87171);
+  --on-accent: light-dark(#000000, #000000);
+  --accent-2: light-dark(#1a237e, #8c9eff);
+  --on-accent-2: light-dark(#ffffff, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #29332e);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #37312b);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #372e2f);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #2c3139);
+  --focus: light-dark(#ef4444, #f87171);
+  --selection: light-dark(#ffd1cc, #422425);
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }

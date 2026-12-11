@@ -1,0 +1,84 @@
+/* Glass Luxury · dhondooo themes · https://themes.dhondooo.com/glass/
+   Light and dark in one file. Leave <html> alone to follow the system,
+   or set data-mode="light" or data-mode="dark" on it.
+   Colour variants: add data-variant="mystic" to <html>.
+   Generated from the same source as DESIGN.md. */
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap");
+
+:root {
+  color-scheme: light dark;
+  --font-display: "Instrument Serif", Georgia, serif;
+  --font-body: Manrope, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --display-size: clamp(2.3rem, 1.6rem + 3vw, 3.4rem);
+  --display-weight: 400;
+  --display-tracking: -0.01em;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --radius-tag: 999px;
+  --border-width: 1px;
+  --shadow: inset 0 1px 0 rgb(255 255 255 / .10), 0 20px 50px -20px rgb(0 0 0 / .45);
+  --shadow-button: 0 6px 20px -6px color-mix(in srgb, var(--accent) 60%, transparent);
+  --duration: 240ms;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  --bg: light-dark(#f7f5f0, #07080c);
+  --surface: light-dark(#ffffff, #11141c);
+  --surface-raised: light-dark(#f1eee6, #181c27);
+  --surface-inset: light-dark(#fbfaf7, #0c0e14);
+  --text: light-dark(#12141a, #f3f4f6);
+  --text-2: light-dark(#4b5160, #aeb4c0);
+  --text-3: light-dark(#6f7585, #868d9c);
+  --line: light-dark(#e6e1d5, #22262f);
+  --line-strong: light-dark(#9c937f, #5e6472);
+  --accent: light-dark(#047857, #10b981);
+  --accent-hover: light-dark(#156349, #37cd93);
+  --accent-subtle: light-dark(#e4eee9, #192e2d);
+  --accent-text: light-dark(#047857, #10b981);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#a8862b, #d4af37);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #22302f);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #302d2d);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #312a31);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #252d3a);
+  --focus: light-dark(#047857, #10b981);
+  --selection: light-dark(#bbd1c3, #143229);
+}
+:root[data-mode="light"] { color-scheme: light; }
+:root[data-mode="dark"] { color-scheme: dark; }
+
+/* Mystic Night · my-reading · concept */
+:root[data-variant="mystic"] {
+  --bg: light-dark(#f5f4fe, #0d0b18);
+  --surface: light-dark(#ffffff, #17132a);
+  --surface-raised: light-dark(#edecff, #211b3a);
+  --surface-inset: light-dark(#faf9ff, #110e1f);
+  --text: light-dark(#14121f, #f4f3fe);
+  --text-2: light-dark(#514f5f, #b3b1c4);
+  --text-3: light-dark(#757384, #8c8b9c);
+  --line: light-dark(#e1dff2, #262432);
+  --line-strong: light-dark(#9391a6, #646272);
+  --accent: light-dark(#7b2cbf, #a66be0);
+  --accent-hover: light-dark(#6a0fab, #b97ef4);
+  --accent-subtle: light-dark(#eee7f9, #2e2147);
+  --accent-text: light-dark(#7b2cbf, #b176ec);
+  --on-accent: light-dark(#ffffff, #000000);
+  --accent-2: light-dark(#b8860b, #ffd700);
+  --on-accent-2: light-dark(#000000, #000000);
+  --success: light-dark(#126d33, #89e29d);
+  --success-subtle: light-dark(#e8f0e9, #27303c);
+  --warning: light-dark(#8d5e01, #fdcb84);
+  --warning-subtle: light-dark(#f4eee7, #352d3a);
+  --danger: light-dark(#9e2d28, #feb6ad);
+  --danger-subtle: light-dark(#f8eae8, #362a3e);
+  --info: light-dark(#155d9c, #a5cffb);
+  --info-subtle: light-dark(#e8eef6, #2b2d47);
+  --focus: light-dark(#7b2cbf, #a66be0);
+  --selection: light-dark(#d1bfef, #322349);
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --duration: 0ms; } }
